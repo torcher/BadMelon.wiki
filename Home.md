@@ -1,1 +1,3 @@
-Welcome to the BadMelon wiki!
+The BadMelon project was created to help automate your home pantry inventory in a more natural way. The ideal use case is to find recipes you want to make, and add to your shopping list only the items you need that you don't already have. Then items marked purchased will be added to your inventory.
+
+From the obvious, like showing a list of what Recipes you can make with your inventory, to tracking nutritional or sustainability information such as how much food was purchased but not used in a Recipe - there are many ways this format can help people reduce waste and save money.
