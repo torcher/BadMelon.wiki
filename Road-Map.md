@@ -9,7 +9,7 @@ User setup release, including full user account setup and at least basic registr
 ## v1.0.0-beta
 Recipe management focused will include abilities to search inventory for make-able Recipes, create meal plans to add multiple Recipes to a Shopping Cart or remove multiple Recipes from an Inventory.
 
-##v1.0.0-charlie
+## v1.0.0-charlie
 UI Design review.
 
 ## v1.0.0-RC
